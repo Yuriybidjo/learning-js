@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>if-else statements | Task 4</title>
+</head>
+
+<body>
+  <pre>
+    Перевірка на високосний рік ( користувач вводить рік, ви повертаєте чи він високосний чи ні)
+  </pre>
+
+  <script>
+    const year = parseInt(prompt("Введіть рік для перевірки на високосний:"));
+
+    if (isNaN(year)) {
+      alert("Будь ласка, введіть дійсний рік.");
+    } else if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+      alert(`${year} є високосним роком.`);
+    } else {
+      alert(`${year} не є високосним роком.`);
+    }
+  </script>
+</body>
+
+</html>

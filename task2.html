@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>if-else statements | Task 2</title>
+</head>
+
+<body>
+  <section>
+    <div class="wrapper">
+      <div id="month-card" class="p-6 bg-white shadow-lg rounded-xl text-center">
+        <h2 id="display-name" class="text-2xl font-bold text-gray-800">
+          Enter a number to start
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <pre>
+    Task 1: Визначення сезону ( користувач вводить назву місяця ви повертаєте назву сезону)
+    Task 2: Визначення місяця ( користувач вводить номер місяця ви повертаєте назву місяця)
+  </pre>
+
+  <script>
+    // Task 1:
+    let month = prompt("Enter the month:").toLowerCase();
+    let season;
+
+    switch (month) {
+      case "december":
+      case "january":
+      case "february":
+        season = "Winter";
+        break;
+
+      case "march":
+      case "april":
+      case "may":
+        season = "Spring";
+        break;
+
+      case "june":
+      case "july":
+      case "august":
+        season = "Summer";
+        break;
+
+      case "september":
+      case "october":
+      case "november":
+        season = "Autumn";
+        break;
+
+      default:
+        season = "Invalid month name";
+    }
+
+    alert(season);
+
+    // Task 2: 
+    let monthNumber = +prompt("Enter month number (1-12):");
+    let monthName;
+
+    switch (monthNumber) {
+      case 1:
+        monthName = "January";
+        break;
+      case 2:
+        monthName = "February";
+        break;
+      case 3:
+        monthName = "March";
+        break;
+      case 4:
+        monthName = "April";
+        break;
+      case 5:
+        monthName = "May";
+        break;
+      case 6:
+        monthName = "June";
+        break;
+      case 7:
+        monthName = "July";
+        break;
+      case 8:
+        monthName = "August";
+        break;
+      case 9:
+        monthName = "September";
+        break;
+      case 10:
+        monthName = "October";
+        break;
+      case 11:
+        monthName = "November";
+        break;
+      case 12:
+        monthName = "December";
+        break;
+      default:
+        monthName = "Invalid month number";
+    }
+
+    alert(monthName); 
+  </script>
+</body>
+
+</html>

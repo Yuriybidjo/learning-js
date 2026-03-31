@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ternary Operator</title>
+</head>
+<body>
+<pre>
+ ternary operator
+condition ? expression1 : expression2;
+</pre>
+
+<script>
+ let age = 18;
+
+ let canVote = (age >= 18) ? "Yes, you can vote.": "No, you cannot vote";
+
+ console.log("canVote :" + canVote);
+
+//  
+
+ let currentDay = new Date();
+ let dayOfWeek = currentDay.getDay();
+  let dayName = (dayOfWeek === 0) ? "Sunday" :
+                (dayOfWeek === 1) ? "Monday" :
+                (dayOfWeek === 2) ? "Tuesday" :
+                (dayOfWeek === 3) ? "Wednesday" :
+                (dayOfWeek === 4) ? "Thursday" :
+                (dayOfWeek === 5) ? "Friday" : "Saturday";
+
+ console.log("Day of the week: " + dayName);
+
+</script>
+</body>
+</html>

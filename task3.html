@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>if-else statements | Task 3</title>
+</head>
+
+<body>
+  <pre>
+      Перевірка на парність числа ( користувач вводить число, ви повертаєте чи воно парне чи ні)
+  </pre>
+
+  <script>
+    const number = parseInt(prompt("Введіть число для перевірки на парність:"));
+
+    if (isNaN(number)) {
+      alert("Будь ласка, введіть дійсне число.");
+    } else if (number % 2 === 0) {
+      alert(`${number} є парним числом.`);
+    } else {
+      alert(`${number} є непарним числом.`);
+    }
+  </script>
+</body>
+
+</html>
